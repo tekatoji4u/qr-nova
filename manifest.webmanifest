@@ -1,6 +1,8 @@
 {
-  "name": "QR NOVA",
-  "short_name": "QR Nova",
+  "id": "/hd-qrnova/",
+  "name": "HD-QRNova",
+  "short_name": "HD-QRNova",
+  "description": "Công cụ tạo mã QR trong hệ sinh thái HD BizFlow",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
