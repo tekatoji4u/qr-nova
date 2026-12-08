@@ -1,17 +1,18 @@
 <p align="center">
-  <img src="icons/icon-192.png" alt="Biểu tượng QR Nova" width="96" height="96">
+  <img src="icons/icon-192.png" alt="Biểu tượng HD-QRNova" width="96" height="96">
 </p>
 
-<h1 align="center">QR NOVA</h1>
+<h1 align="center">HD-QRNova</h1>
 
 <p align="center"><b>Sáng tạo mã QR theo cách của bạn.</b><br>
-Công cụ tạo mã QR tĩnh và VietQR nhận chuyển khoản, chạy hoàn toàn trong trình duyệt, chỉ với một tệp HTML.</p>
+Công cụ tạo mã QR tĩnh và VietQR nhận chuyển khoản, chạy hoàn toàn trong trình duyệt, chỉ với một tệp HTML.<br>
+Một ứng dụng trong hệ sinh thái <b>HD BizFlow</b> · <a href="https://www.hd-bizflow.vn/hd-qrnova">www.hd-bizflow.vn/hd-qrnova</a></p>
 
-![Tạo mã QR liên kết trên QR Nova](docs/screenshots/02-tao-ma-qr.png)
+![Tạo mã QR liên kết trên HD-QRNova](docs/screenshots/02-tao-ma-qr.png)
 
 ## Giới thiệu
 
-QR Nova là ứng dụng web gói gọn trong một tệp `index.html`. Mở tệp là dùng được ngay: không cần cài đặt, không cần tài khoản, không gọi máy chủ, CDN hay API bên ngoài. Mọi dữ liệu bạn nhập đều được xử lý ngay trên thiết bị.
+HD-QRNova là ứng dụng web gói gọn trong một tệp `index.html`. Mở tệp là dùng được ngay: không cần cài đặt, không cần tài khoản, không gọi máy chủ, CDN hay API bên ngoài. Mọi dữ liệu bạn nhập đều được xử lý ngay trên thiết bị.
 
 ## Tính năng chính
 
