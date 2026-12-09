@@ -16,6 +16,12 @@ HD-QRNova là ứng dụng web gói gọn trong một tệp `index.html`. Mở t
 
 ## Tính năng chính
 
+### Màn hình chính kiểu iOS
+
+Khi mở ứng dụng, các chức năng hiện thành lưới icon như trên iPhone. Chạm icon để mở chức năng. Bấm **Sửa** (hoặc giữ một icon) để chọn chức năng nào được đưa lên màn hình chính: chạm dấu − để bỏ, dấu + để thêm (gồm cả Thông tin, Tour, Sáng / Tối). Lựa chọn được lưu trên trình duyệt. Nút **Màn hình chính** trên thanh công cụ đưa bạn quay lại bất cứ lúc nào.
+
+![Màn hình chính kiểu iOS](docs/screenshots/09-man-hinh-chinh.png)
+
 ### 7 loại mã QR thông dụng
 
 Chọn loại mã từ thanh điều hướng bên trái:
